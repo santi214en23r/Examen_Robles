@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "788139944948",
+    "project_id": "loginrobles",
+    "storage_bucket": "loginrobles.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:788139944948:android:7ba3a771521956a12327a1",
+        "android_client_info": {
+          "package_name": "com.example.login_robles"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCo893vlpCKJlnj5gLW_A0E3151z-nz7YE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
